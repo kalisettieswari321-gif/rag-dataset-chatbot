@@ -7,6 +7,7 @@ from src.config import DEFAULT_GROQ_MODEL, FALLBACK_MESSAGE, PROJECT_ROOT, confi
 # Set the certificate bundle before the Groq client opens a connection.
 configure_ssl()
 
+import streamlit as st
 from dotenv import load_dotenv
 from groq import (
     APIConnectionError,
@@ -17,6 +18,7 @@ from groq import (
     PermissionDeniedError,
     RateLimitError,
 )
+from streamlit.errors import StreamlitSecretNotFoundError
 
 
 class LLMError(Exception):
@@ -39,7 +41,7 @@ SYSTEM_PROMPT = (
 
 
 def get_client() -> Groq:
-    """Create a Groq client using the key stored in the project .env file.
+    """Create a Groq client using a local or Streamlit-managed API key.
 
     Returns:
         A Groq client.
@@ -50,8 +52,14 @@ def get_client() -> Groq:
     load_dotenv(PROJECT_ROOT / ".env")
     api_key = os.getenv("GROQ_API_KEY", "").strip()
     if api_key == "" or api_key == "your_groq_api_key_here":
+        try:
+            api_key = str(st.secrets["GROQ_API_KEY"]).strip()
+        except (KeyError, StreamlitSecretNotFoundError):
+            api_key = ""
+    if api_key == "" or api_key == "your_groq_api_key_here":
         raise LLMError(
-            "GROQ_API_KEY is missing. Add your key to the .env file in the project folder."
+            "GROQ_API_KEY is missing. Add it to the project .env file or "
+            "Streamlit Community Cloud secrets."
         )
     return Groq(api_key=api_key)
 

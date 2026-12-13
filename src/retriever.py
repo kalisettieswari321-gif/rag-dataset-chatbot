@@ -1,9 +1,9 @@
 """Retrieve the closest FAQ documents for a user question."""
 
 from src.config import DOCUMENTS_PATH, SIMILARITY_THRESHOLD, TOP_K
-from src.embeddings import embed_query
+from src.embeddings import embed_query, load_embeddings
 from src.preprocessing import load_documents
-from src.vector_store import load_index, search_index
+from src.vector_store import build_index, load_index, search_index
 
 
 class Retriever:
@@ -12,7 +12,17 @@ class Retriever:
     def __init__(self) -> None:
         """Load the documents and the FAISS index, then check their sizes."""
         self.documents = load_documents(DOCUMENTS_PATH)
-        self.index = load_index()
+        try:
+            self.index = load_index()
+        except FileNotFoundError:
+            embeddings = load_embeddings()
+            if embeddings.shape[0] != len(self.documents):
+                raise ValueError(
+                    "Document count "
+                    f"({len(self.documents)}) does not match embedding rows "
+                    f"({embeddings.shape[0]}). Rerun the embeddings module."
+                )
+            self.index = build_index(embeddings)
         if int(self.index.ntotal) != len(self.documents):
             raise ValueError(
                 "The FAISS index has "

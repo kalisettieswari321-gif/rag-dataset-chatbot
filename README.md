@@ -74,6 +74,17 @@ Copy `.env.example` to `.env`.
 
 `.env` is listed in `.gitignore` and must not be committed.
 
+## Deploy on Streamlit Community Cloud
+
+Create the app with `app.py` as the entry point and select Python 3.12. Add
+`GROQ_API_KEY` in the app's Streamlit Cloud **Settings > Secrets**; do not
+commit a `.env` file or credentials. `GROQ_MODEL` is optional.
+
+The FAISS index is ignored by Git. When it is not present, the app builds it
+in memory from the committed `data/embeddings.npy` and `data/documents.json`.
+No local index file or embedding-model download is needed to initialize the
+index.
+
 ## Build the dataset index
 
 Run these commands in order with the project virtual environment. The first command prepares documents, the second creates embeddings, and the third builds the FAISS index.
