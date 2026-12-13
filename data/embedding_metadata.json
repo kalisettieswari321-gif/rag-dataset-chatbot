@@ -1,0 +1,464 @@
+[
+  {
+    "row_index": 0,
+    "doc_id": "doc_1",
+    "source_id": 1,
+    "category": "Courses",
+    "question": "What undergraduate engineering branches does Greenfield Institute of Technology offer?"
+  },
+  {
+    "row_index": 1,
+    "doc_id": "doc_2",
+    "source_id": 2,
+    "category": "Courses",
+    "question": "How long is a B.Tech at GIT?"
+  },
+  {
+    "row_index": 2,
+    "doc_id": "doc_3",
+    "source_id": 3,
+    "category": "Courses",
+    "question": "Does GIT run any master's programs?"
+  },
+  {
+    "row_index": 3,
+    "doc_id": "doc_4",
+    "source_id": 4,
+    "category": "Courses",
+    "question": "When do regular classes run?"
+  },
+  {
+    "row_index": 4,
+    "doc_id": "doc_5",
+    "source_id": 5,
+    "category": "Courses",
+    "question": "Is year one the same for every branch?"
+  },
+  {
+    "row_index": 5,
+    "doc_id": "doc_6",
+    "source_id": 6,
+    "category": "Courses",
+    "question": "From which year can students choose electives?"
+  },
+  {
+    "row_index": 6,
+    "doc_id": "doc_7",
+    "source_id": 7,
+    "category": "Admissions",
+    "question": "When does B.Tech admission open and close?"
+  },
+  {
+    "row_index": 7,
+    "doc_id": "doc_8",
+    "source_id": 8,
+    "category": "Admissions",
+    "question": "How do I send in an application?"
+  },
+  {
+    "row_index": 8,
+    "doc_id": "doc_9",
+    "source_id": 9,
+    "category": "Admissions",
+    "question": "What is used to prepare the B.Tech merit list?"
+  },
+  {
+    "row_index": 9,
+    "doc_id": "doc_10",
+    "source_id": 10,
+    "category": "Admissions",
+    "question": "Can you tell me the application charge?"
+  },
+  {
+    "row_index": 10,
+    "doc_id": "doc_11",
+    "source_id": 11,
+    "category": "Admissions",
+    "question": "How soon does the institute email an offer letter?"
+  },
+  {
+    "row_index": 11,
+    "doc_id": "doc_12",
+    "source_id": 12,
+    "category": "Admissions",
+    "question": "How many days do I have to confirm my seat?"
+  },
+  {
+    "row_index": 12,
+    "doc_id": "doc_13",
+    "source_id": 13,
+    "category": "Eligibility",
+    "question": "What Class 12 result is required for B.Tech?"
+  },
+  {
+    "row_index": 13,
+    "doc_id": "doc_14",
+    "source_id": 14,
+    "category": "Eligibility",
+    "question": "How old must a B.Tech applicant be?"
+  },
+  {
+    "row_index": 14,
+    "doc_id": "doc_15",
+    "source_id": 15,
+    "category": "Eligibility",
+    "question": "Can someone with a bachelor's degree apply for M.Tech?"
+  },
+  {
+    "row_index": 15,
+    "doc_id": "doc_16",
+    "source_id": 16,
+    "category": "Eligibility",
+    "question": "Is there a relaxation in the Class 12 percentage?"
+  },
+  {
+    "row_index": 16,
+    "doc_id": "doc_17",
+    "source_id": 17,
+    "category": "Eligibility",
+    "question": "I finished a diploma. Can I join directly in the second year?"
+  },
+  {
+    "row_index": 17,
+    "doc_id": "doc_18",
+    "source_id": 18,
+    "category": "Fees",
+    "question": "What is the B.Tech tuition for one semester?"
+  },
+  {
+    "row_index": 18,
+    "doc_id": "doc_19",
+    "source_id": 19,
+    "category": "Fees",
+    "question": "How much is the M.Tech tuition?"
+  },
+  {
+    "row_index": 19,
+    "doc_id": "doc_20",
+    "source_id": 20,
+    "category": "Fees",
+    "question": "Do newly admitted students pay a caution deposit?"
+  },
+  {
+    "row_index": 20,
+    "doc_id": "doc_21",
+    "source_id": 21,
+    "category": "Fees",
+    "question": "Where can I pay the tuition?"
+  },
+  {
+    "row_index": 21,
+    "doc_id": "doc_22",
+    "source_id": 22,
+    "category": "Fees",
+    "question": "What happens if tuition is paid after the due date?"
+  },
+  {
+    "row_index": 22,
+    "doc_id": "doc_23",
+    "source_id": 23,
+    "category": "Fees",
+    "question": "When is the tuition receipt ready?"
+  },
+  {
+    "row_index": 23,
+    "doc_id": "doc_24",
+    "source_id": 24,
+    "category": "Placements",
+    "question": "Where is the placement cell located?"
+  },
+  {
+    "row_index": 24,
+    "doc_id": "doc_25",
+    "source_id": 25,
+    "category": "Placements",
+    "question": "Which employers came to campus in the latest season?"
+  },
+  {
+    "row_index": 25,
+    "doc_id": "doc_26",
+    "source_id": 26,
+    "category": "Placements",
+    "question": "What average package did the 2025 batch receive?"
+  },
+  {
+    "row_index": 26,
+    "doc_id": "doc_27",
+    "source_id": 27,
+    "category": "Placements",
+    "question": "What was the highest package in 2025?"
+  },
+  {
+    "row_index": 27,
+    "doc_id": "doc_28",
+    "source_id": 28,
+    "category": "Placements",
+    "question": "When does pre-placement training start?"
+  },
+  {
+    "row_index": 28,
+    "doc_id": "doc_29",
+    "source_id": 29,
+    "category": "Placements",
+    "question": "Can a student with a backlog register for campus interviews?"
+  },
+  {
+    "row_index": 29,
+    "doc_id": "doc_30",
+    "source_id": 30,
+    "category": "Scholarships",
+    "question": "How does a high GPA change the next semester's tuition?"
+  },
+  {
+    "row_index": 30,
+    "doc_id": "doc_31",
+    "source_id": 31,
+    "category": "Scholarships",
+    "question": "Is there support for a family with a low yearly income?"
+  },
+  {
+    "row_index": 31,
+    "doc_id": "doc_32",
+    "source_id": 32,
+    "category": "Scholarships",
+    "question": "Scholarship forms: when is the window?"
+  },
+  {
+    "row_index": 32,
+    "doc_id": "doc_33",
+    "source_id": 33,
+    "category": "Scholarships",
+    "question": "What does the Founders Award give?"
+  },
+  {
+    "row_index": 33,
+    "doc_id": "doc_34",
+    "source_id": 34,
+    "category": "Scholarships",
+    "question": "When are scholarship results published?"
+  },
+  {
+    "row_index": 34,
+    "doc_id": "doc_35",
+    "source_id": 35,
+    "category": "Hostel",
+    "question": "Are the hostels separate for men and women?"
+  },
+  {
+    "row_index": 35,
+    "doc_id": "doc_36",
+    "source_id": 36,
+    "category": "Hostel",
+    "question": "What furniture is provided in a hostel room?"
+  },
+  {
+    "row_index": 36,
+    "doc_id": "doc_37",
+    "source_id": 37,
+    "category": "Hostel",
+    "question": "What time does the hostel gate close on weekdays?"
+  },
+  {
+    "row_index": 37,
+    "doc_id": "doc_38",
+    "source_id": 38,
+    "category": "Hostel",
+    "question": "What are the dining hall timings?"
+  },
+  {
+    "row_index": 38,
+    "doc_id": "doc_39",
+    "source_id": 39,
+    "category": "Hostel",
+    "question": "Can parents visit a hostel resident?"
+  },
+  {
+    "row_index": 39,
+    "doc_id": "doc_40",
+    "source_id": 40,
+    "category": "Hostel",
+    "question": "Is Wi-Fi available for hostel residents?"
+  },
+  {
+    "row_index": 40,
+    "doc_id": "doc_41",
+    "source_id": 41,
+    "category": "Library",
+    "question": "Where is the central library, and what are its hours?"
+  },
+  {
+    "row_index": 41,
+    "doc_id": "doc_42",
+    "source_id": 42,
+    "category": "Library",
+    "question": "How many books can a student borrow, and for how long?"
+  },
+  {
+    "row_index": 42,
+    "doc_id": "doc_43",
+    "source_id": 43,
+    "category": "Library",
+    "question": "What is charged if a library book is returned late?"
+  },
+  {
+    "row_index": 43,
+    "doc_id": "doc_44",
+    "source_id": 44,
+    "category": "Library",
+    "question": "How large is the library collection?"
+  },
+  {
+    "row_index": 44,
+    "doc_id": "doc_45",
+    "source_id": 45,
+    "category": "Library",
+    "question": "Where are the quiet seats and the group rooms?"
+  },
+  {
+    "row_index": 45,
+    "doc_id": "doc_46",
+    "source_id": 46,
+    "category": "Transportation",
+    "question": "Which neighbourhoods do the college buses serve?"
+  },
+  {
+    "row_index": 46,
+    "doc_id": "doc_47",
+    "source_id": 47,
+    "category": "Transportation",
+    "question": "What time do weekday buses leave the campus?"
+  },
+  {
+    "row_index": 47,
+    "doc_id": "doc_48",
+    "source_id": 48,
+    "category": "Transportation",
+    "question": "When do morning buses reach the main gate?"
+  },
+  {
+    "row_index": 48,
+    "doc_id": "doc_49",
+    "source_id": 49,
+    "category": "Transportation",
+    "question": "Where do I ask about a college bus route?"
+  },
+  {
+    "row_index": 49,
+    "doc_id": "doc_50",
+    "source_id": 50,
+    "category": "Transportation",
+    "question": "What should I show before getting on a college bus?"
+  },
+  {
+    "row_index": 50,
+    "doc_id": "doc_51",
+    "source_id": 51,
+    "category": "Laboratories",
+    "question": "How many computers are in the computing laboratory, and when is it open?"
+  },
+  {
+    "row_index": 51,
+    "doc_id": "doc_52",
+    "source_id": 52,
+    "category": "Laboratories",
+    "question": "What should I wear in the electronics laboratory?"
+  },
+  {
+    "row_index": 52,
+    "doc_id": "doc_53",
+    "source_id": 53,
+    "category": "Laboratories",
+    "question": "When are first-year laboratory sessions held?"
+  },
+  {
+    "row_index": 53,
+    "doc_id": "doc_54",
+    "source_id": 54,
+    "category": "Laboratories",
+    "question": "Lab record deadline?"
+  },
+  {
+    "row_index": 54,
+    "doc_id": "doc_55",
+    "source_id": 55,
+    "category": "Laboratories",
+    "question": "Where is the mechanical workshop?"
+  },
+  {
+    "row_index": 55,
+    "doc_id": "doc_56",
+    "source_id": 56,
+    "category": "Campus",
+    "question": "What is the street address of the campus?"
+  },
+  {
+    "row_index": 56,
+    "doc_id": "doc_57",
+    "source_id": 57,
+    "category": "Campus",
+    "question": "Which kind of university is the institute affiliated with?"
+  },
+  {
+    "row_index": 57,
+    "doc_id": "doc_58",
+    "source_id": 58,
+    "category": "Campus",
+    "question": "What are the visitor hours at the main gate?"
+  },
+  {
+    "row_index": 58,
+    "doc_id": "doc_59",
+    "source_id": 59,
+    "category": "Campus",
+    "question": "Is there a cafeteria for snacks?"
+  },
+  {
+    "row_index": 59,
+    "doc_id": "doc_60",
+    "source_id": 60,
+    "category": "Campus",
+    "question": "What help is available if a student feels unwell on campus?"
+  },
+  {
+    "row_index": 60,
+    "doc_id": "doc_61",
+    "source_id": 61,
+    "category": "Campus",
+    "question": "Which sports facilities can students use?"
+  },
+  {
+    "row_index": 61,
+    "doc_id": "doc_62",
+    "source_id": 62,
+    "category": "Academics",
+    "question": "How many teaching weeks are there in a semester?"
+  },
+  {
+    "row_index": 62,
+    "doc_id": "doc_63",
+    "source_id": 63,
+    "category": "Academics",
+    "question": "How much attendance is needed for the end-of-semester assessment?"
+  },
+  {
+    "row_index": 63,
+    "doc_id": "doc_64",
+    "source_id": 64,
+    "category": "Academics",
+    "question": "Could you explain the letter grading scale used at the institute?"
+  },
+  {
+    "row_index": 64,
+    "doc_id": "doc_65",
+    "source_id": 65,
+    "category": "Academics",
+    "question": "What can a student do after failing a course?"
+  },
+  {
+    "row_index": 65,
+    "doc_id": "doc_66",
+    "source_id": 66,
+    "category": "Academics",
+    "question": "Where are faculty office hours posted?"
+  }
+]

@@ -1,0 +1,596 @@
+[
+  {
+    "doc_id": "doc_1",
+    "source_id": 1,
+    "category": "Courses",
+    "question": "What undergraduate engineering branches does Greenfield Institute of Technology offer?",
+    "answer": "Greenfield Institute of Technology (GIT) offers four-year Bachelor of Technology programs in Computer Science, Electronics, Mechanical Engineering, and Civil Engineering. These are the undergraduate engineering branches taught at the institute.",
+    "text": "Category: Courses\nQuestion: What undergraduate engineering branches does Greenfield Institute of Technology offer?\nAnswer: Greenfield Institute of Technology (GIT) offers four-year Bachelor of Technology programs in Computer Science, Electronics, Mechanical Engineering, and Civil Engineering. These are the undergraduate engineering branches taught at the institute.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_2",
+    "source_id": 2,
+    "category": "Courses",
+    "question": "How long is a B.Tech at GIT?",
+    "answer": "Each Bachelor of Technology program at Greenfield Institute of Technology lasts four years and is divided into eight semesters. A student finishes the degree by completing all eight semesters.",
+    "text": "Category: Courses\nQuestion: How long is a B.Tech at GIT?\nAnswer: Each Bachelor of Technology program at Greenfield Institute of Technology lasts four years and is divided into eight semesters. A student finishes the degree by completing all eight semesters.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_3",
+    "source_id": 3,
+    "category": "Courses",
+    "question": "Does GIT run any master's programs?",
+    "answer": "Greenfield Institute of Technology offers two-year Master of Technology programs in Computer Science and in Embedded Systems. These postgraduate courses sit alongside the undergraduate programs.",
+    "text": "Category: Courses\nQuestion: Does GIT run any master's programs?\nAnswer: Greenfield Institute of Technology offers two-year Master of Technology programs in Computer Science and in Embedded Systems. These postgraduate courses sit alongside the undergraduate programs.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_4",
+    "source_id": 4,
+    "category": "Courses",
+    "question": "When do regular classes run?",
+    "answer": "Regular classes at Greenfield Institute of Technology are held from Monday to Friday, starting at 9:00 AM and ending at 4:30 PM. That is the usual daytime class schedule.",
+    "text": "Category: Courses\nQuestion: When do regular classes run?\nAnswer: Regular classes at Greenfield Institute of Technology are held from Monday to Friday, starting at 9:00 AM and ending at 4:30 PM. That is the usual daytime class schedule.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_5",
+    "source_id": 5,
+    "category": "Courses",
+    "question": "Is year one the same for every branch?",
+    "answer": "During the first year at Greenfield Institute of Technology, students in every B.Tech branch follow one common curriculum. The institute uses that shared first-year plan for all undergraduate branches.",
+    "text": "Category: Courses\nQuestion: Is year one the same for every branch?\nAnswer: During the first year at Greenfield Institute of Technology, students in every B.Tech branch follow one common curriculum. The institute uses that shared first-year plan for all undergraduate branches.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_6",
+    "source_id": 6,
+    "category": "Courses",
+    "question": "From which year can students choose electives?",
+    "answer": "Students at Greenfield Institute of Technology begin choosing elective subjects from the third year of the B.Tech program. Elective choices open from that year onward.",
+    "text": "Category: Courses\nQuestion: From which year can students choose electives?\nAnswer: Students at Greenfield Institute of Technology begin choosing elective subjects from the third year of the B.Tech program. Elective choices open from that year onward.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_7",
+    "source_id": 7,
+    "category": "Admissions",
+    "question": "When does B.Tech admission open and close?",
+    "answer": "B.Tech admissions at Greenfield Institute of Technology open in April and close in June each year. The application has to be sent inside that April-to-June window.",
+    "text": "Category: Admissions\nQuestion: When does B.Tech admission open and close?\nAnswer: B.Tech admissions at Greenfield Institute of Technology open in April and close in June each year. The application has to be sent inside that April-to-June window.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_8",
+    "source_id": 8,
+    "category": "Admissions",
+    "question": "How do I send in an application?",
+    "answer": "Applicants submit the Greenfield Institute of Technology admission form online through the institute admissions portal. The portal is the way to send in that application.",
+    "text": "Category: Admissions\nQuestion: How do I send in an application?\nAnswer: Applicants submit the Greenfield Institute of Technology admission form online through the institute admissions portal. The portal is the way to send in that application.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_9",
+    "source_id": 9,
+    "category": "Admissions",
+    "question": "What is used to prepare the B.Tech merit list?",
+    "answer": "Greenfield Institute of Technology prepares the B.Tech merit list from the Greenfield Engineering Entrance Test score and the applicant's Class 12 marks. Both results are used together for selection.",
+    "text": "Category: Admissions\nQuestion: What is used to prepare the B.Tech merit list?\nAnswer: Greenfield Institute of Technology prepares the B.Tech merit list from the Greenfield Engineering Entrance Test score and the applicant's Class 12 marks. Both results are used together for selection.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_10",
+    "source_id": 10,
+    "category": "Admissions",
+    "question": "Can you tell me the application charge?",
+    "answer": "The B.Tech application charge at Greenfield Institute of Technology is Rs. 800. This amount is paid while the online admission form is submitted.",
+    "text": "Category: Admissions\nQuestion: Can you tell me the application charge?\nAnswer: The B.Tech application charge at Greenfield Institute of Technology is Rs. 800. This amount is paid while the online admission form is submitted.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_11",
+    "source_id": 11,
+    "category": "Admissions",
+    "question": "How soon does the institute email an offer letter?",
+    "answer": "Greenfield Institute of Technology emails an admission offer letter within 15 working days after the merit list is published. The letter goes to the email address written on the application.",
+    "text": "Category: Admissions\nQuestion: How soon does the institute email an offer letter?\nAnswer: Greenfield Institute of Technology emails an admission offer letter within 15 working days after the merit list is published. The letter goes to the email address written on the application.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_12",
+    "source_id": 12,
+    "category": "Admissions",
+    "question": "How many days do I have to confirm my seat?",
+    "answer": "A student who receives an offer from Greenfield Institute of Technology must confirm the seat within 7 days by paying the first-semester tuition. The seat is held only when that payment arrives inside those 7 days.",
+    "text": "Category: Admissions\nQuestion: How many days do I have to confirm my seat?\nAnswer: A student who receives an offer from Greenfield Institute of Technology must confirm the seat within 7 days by paying the first-semester tuition. The seat is held only when that payment arrives inside those 7 days.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_13",
+    "source_id": 13,
+    "category": "Eligibility",
+    "question": "What Class 12 result is required for B.Tech?",
+    "answer": "B.Tech applicants to Greenfield Institute of Technology need at least 60 percent in Class 12, including Physics, Chemistry, and Mathematics. The institute checks that minimum on the application.",
+    "text": "Category: Eligibility\nQuestion: What Class 12 result is required for B.Tech?\nAnswer: B.Tech applicants to Greenfield Institute of Technology need at least 60 percent in Class 12, including Physics, Chemistry, and Mathematics. The institute checks that minimum on the application.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_14",
+    "source_id": 14,
+    "category": "Eligibility",
+    "question": "How old must a B.Tech applicant be?",
+    "answer": "A B.Tech applicant to Greenfield Institute of Technology must be at least 17 years old on 1 July of the admission year. Age is checked against that July date.",
+    "text": "Category: Eligibility\nQuestion: How old must a B.Tech applicant be?\nAnswer: A B.Tech applicant to Greenfield Institute of Technology must be at least 17 years old on 1 July of the admission year. Age is checked against that July date.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_15",
+    "source_id": 15,
+    "category": "Eligibility",
+    "question": "Can someone with a bachelor's degree apply for M.Tech?",
+    "answer": "Applicants to the M.Tech programs at Greenfield Institute of Technology need a B.Tech degree with at least 55 percent marks. That rule is the postgraduate eligibility requirement.",
+    "text": "Category: Eligibility\nQuestion: Can someone with a bachelor's degree apply for M.Tech?\nAnswer: Applicants to the M.Tech programs at Greenfield Institute of Technology need a B.Tech degree with at least 55 percent marks. That rule is the postgraduate eligibility requirement.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_16",
+    "source_id": 16,
+    "category": "Eligibility",
+    "question": "Is there a relaxation in the Class 12 percentage?",
+    "answer": "Greenfield Institute of Technology allows a 5 percent relaxation in the Class 12 minimum for applicants covered by the reservation categories printed in the institute prospectus. The prospectus is the place that lists who can use this relaxation.",
+    "text": "Category: Eligibility\nQuestion: Is there a relaxation in the Class 12 percentage?\nAnswer: Greenfield Institute of Technology allows a 5 percent relaxation in the Class 12 minimum for applicants covered by the reservation categories printed in the institute prospectus. The prospectus is the place that lists who can use this relaxation.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_17",
+    "source_id": 17,
+    "category": "Eligibility",
+    "question": "I finished a diploma. Can I join directly in the second year?",
+    "answer": "A diploma holder may join the second year of B.Tech at Greenfield Institute of Technology through lateral entry after scoring at least 60 percent in a three-year engineering diploma. This route is for second-year entry.",
+    "text": "Category: Eligibility\nQuestion: I finished a diploma. Can I join directly in the second year?\nAnswer: A diploma holder may join the second year of B.Tech at Greenfield Institute of Technology through lateral entry after scoring at least 60 percent in a three-year engineering diploma. This route is for second-year entry.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_18",
+    "source_id": 18,
+    "category": "Fees",
+    "question": "What is the B.Tech tuition for one semester?",
+    "answer": "The Bachelor of Technology tuition at Greenfield Institute of Technology is Rs. 95,000 per semester. This figure is the academic tuition for each B.Tech semester.",
+    "text": "Category: Fees\nQuestion: What is the B.Tech tuition for one semester?\nAnswer: The Bachelor of Technology tuition at Greenfield Institute of Technology is Rs. 95,000 per semester. This figure is the academic tuition for each B.Tech semester.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_19",
+    "source_id": 19,
+    "category": "Fees",
+    "question": "How much is the M.Tech tuition?",
+    "answer": "Master of Technology tuition at Greenfield Institute of Technology is Rs. 70,000 per semester. Postgraduate students pay this academic tuition every semester.",
+    "text": "Category: Fees\nQuestion: How much is the M.Tech tuition?\nAnswer: Master of Technology tuition at Greenfield Institute of Technology is Rs. 70,000 per semester. Postgraduate students pay this academic tuition every semester.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_20",
+    "source_id": 20,
+    "category": "Fees",
+    "question": "Do newly admitted students pay a caution deposit?",
+    "answer": "Greenfield Institute of Technology collects a one-time caution deposit of Rs. 10,000 when a student is admitted. The institute refunds this deposit after graduation if the student has no pending dues.",
+    "text": "Category: Fees\nQuestion: Do newly admitted students pay a caution deposit?\nAnswer: Greenfield Institute of Technology collects a one-time caution deposit of Rs. 10,000 when a student is admitted. The institute refunds this deposit after graduation if the student has no pending dues.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_21",
+    "source_id": 21,
+    "category": "Fees",
+    "question": "Where can I pay the tuition?",
+    "answer": "Students can pay Greenfield Institute of Technology tuition online on the student portal, or by demand draft drawn in favor of Greenfield Institute of Technology. Those are the two routes for paying academic tuition.",
+    "text": "Category: Fees\nQuestion: Where can I pay the tuition?\nAnswer: Students can pay Greenfield Institute of Technology tuition online on the student portal, or by demand draft drawn in favor of Greenfield Institute of Technology. Those are the two routes for paying academic tuition.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_22",
+    "source_id": 22,
+    "category": "Fees",
+    "question": "What happens if tuition is paid after the due date?",
+    "answer": "Greenfield Institute of Technology adds a late charge of Rs. 500 when academic tuition is paid more than 10 days after the due date. The extra charge applies to that late tuition payment.",
+    "text": "Category: Fees\nQuestion: What happens if tuition is paid after the due date?\nAnswer: Greenfield Institute of Technology adds a late charge of Rs. 500 when academic tuition is paid more than 10 days after the due date. The extra charge applies to that late tuition payment.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_23",
+    "source_id": 23,
+    "category": "Fees",
+    "question": "When is the tuition receipt ready?",
+    "answer": "After a successful tuition payment, Greenfield Institute of Technology places the receipt on the student portal within 24 hours. The student can download the receipt from that portal.",
+    "text": "Category: Fees\nQuestion: When is the tuition receipt ready?\nAnswer: After a successful tuition payment, Greenfield Institute of Technology places the receipt on the student portal within 24 hours. The student can download the receipt from that portal.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_24",
+    "source_id": 24,
+    "category": "Placements",
+    "question": "Where is the placement cell located?",
+    "answer": "The placement cell of Greenfield Institute of Technology is on the first floor of Block C. Students go to that office for campus placement support.",
+    "text": "Category: Placements\nQuestion: Where is the placement cell located?\nAnswer: The placement cell of Greenfield Institute of Technology is on the first floor of Block C. Students go to that office for campus placement support.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_25",
+    "source_id": 25,
+    "category": "Placements",
+    "question": "Which employers came to campus in the latest season?",
+    "answer": "In the latest placement season, Greenfield Institute of Technology hosted Northwind Analytics, Bluepeak Systems, Harborline Robotics, Maplebyte Labs, and Silveroak Networks. These employers visited the campus during that season.",
+    "text": "Category: Placements\nQuestion: Which employers came to campus in the latest season?\nAnswer: In the latest placement season, Greenfield Institute of Technology hosted Northwind Analytics, Bluepeak Systems, Harborline Robotics, Maplebyte Labs, and Silveroak Networks. These employers visited the campus during that season.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_26",
+    "source_id": 26,
+    "category": "Placements",
+    "question": "What average package did the 2025 batch receive?",
+    "answer": "The average annual package for the 2025 graduating batch of Greenfield Institute of Technology was Rs. 6.5 lakh. The placement cell reported this average for that batch.",
+    "text": "Category: Placements\nQuestion: What average package did the 2025 batch receive?\nAnswer: The average annual package for the 2025 graduating batch of Greenfield Institute of Technology was Rs. 6.5 lakh. The placement cell reported this average for that batch.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_27",
+    "source_id": 27,
+    "category": "Placements",
+    "question": "What was the highest package in 2025?",
+    "answer": "The highest annual package reported for the 2025 batch at Greenfield Institute of Technology was Rs. 18 lakh, and it was offered by Northwind Analytics. This figure is the top package for that batch.",
+    "text": "Category: Placements\nQuestion: What was the highest package in 2025?\nAnswer: The highest annual package reported for the 2025 batch at Greenfield Institute of Technology was Rs. 18 lakh, and it was offered by Northwind Analytics. This figure is the top package for that batch.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_28",
+    "source_id": 28,
+    "category": "Placements",
+    "question": "When does pre-placement training start?",
+    "answer": "Pre-placement training at Greenfield Institute of Technology starts in the sixth semester and covers aptitude, coding practice, and interview preparation. The training begins in that semester.",
+    "text": "Category: Placements\nQuestion: When does pre-placement training start?\nAnswer: Pre-placement training at Greenfield Institute of Technology starts in the sixth semester and covers aptitude, coding practice, and interview preparation. The training begins in that semester.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_29",
+    "source_id": 29,
+    "category": "Placements",
+    "question": "Can a student with a backlog register for campus interviews?",
+    "answer": "A student of Greenfield Institute of Technology may register for campus placements only with at least 70 percent attendance and with no standing academic backlog. Both conditions are checked before registration.",
+    "text": "Category: Placements\nQuestion: Can a student with a backlog register for campus interviews?\nAnswer: A student of Greenfield Institute of Technology may register for campus placements only with at least 70 percent attendance and with no standing academic backlog. Both conditions are checked before registration.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_30",
+    "source_id": 30,
+    "category": "Scholarships",
+    "question": "How does a high GPA change the next semester's tuition?",
+    "answer": "Greenfield Institute of Technology grants a 25 percent tuition waiver for the next semester when a student's semester GPA is 9.0 or above. The waiver reduces that following semester's academic tuition.",
+    "text": "Category: Scholarships\nQuestion: How does a high GPA change the next semester's tuition?\nAnswer: Greenfield Institute of Technology grants a 25 percent tuition waiver for the next semester when a student's semester GPA is 9.0 or above. The waiver reduces that following semester's academic tuition.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_31",
+    "source_id": 31,
+    "category": "Scholarships",
+    "question": "Is there support for a family with a low yearly income?",
+    "answer": "A student at Greenfield Institute of Technology whose family income is below Rs. 3 lakh a year may apply for a need-based grant of up to Rs. 40,000 a year. The grant is handled through the scholarship process.",
+    "text": "Category: Scholarships\nQuestion: Is there support for a family with a low yearly income?\nAnswer: A student at Greenfield Institute of Technology whose family income is below Rs. 3 lakh a year may apply for a need-based grant of up to Rs. 40,000 a year. The grant is handled through the scholarship process.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_32",
+    "source_id": 32,
+    "category": "Scholarships",
+    "question": "Scholarship forms: when is the window?",
+    "answer": "Scholarship applications at Greenfield Institute of Technology open in July and close on 31 August. The form has to be submitted during that window.",
+    "text": "Category: Scholarships\nQuestion: Scholarship forms: when is the window?\nAnswer: Scholarship applications at Greenfield Institute of Technology open in July and close on 31 August. The form has to be submitted during that window.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_33",
+    "source_id": 33,
+    "category": "Scholarships",
+    "question": "What does the Founders Award give?",
+    "answer": "The Greenfield Institute of Technology Founders Award gives Rs. 20,000 to the student with the highest yearly result in each B.Tech branch. One award is available in each branch.",
+    "text": "Category: Scholarships\nQuestion: What does the Founders Award give?\nAnswer: The Greenfield Institute of Technology Founders Award gives Rs. 20,000 to the student with the highest yearly result in each B.Tech branch. One award is available in each branch.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_34",
+    "source_id": 34,
+    "category": "Scholarships",
+    "question": "When are scholarship results published?",
+    "answer": "Greenfield Institute of Technology publishes scholarship results on the student portal during the second week of September. Students can read the results on the portal that week.",
+    "text": "Category: Scholarships\nQuestion: When are scholarship results published?\nAnswer: Greenfield Institute of Technology publishes scholarship results on the student portal during the second week of September. Students can read the results on the portal that week.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_35",
+    "source_id": 35,
+    "category": "Hostel",
+    "question": "Are the hostels separate for men and women?",
+    "answer": "Greenfield Institute of Technology provides separate hostels for men and for women on the east side of the campus. Each resident is housed in the hostel set aside for that group.",
+    "text": "Category: Hostel\nQuestion: Are the hostels separate for men and women?\nAnswer: Greenfield Institute of Technology provides separate hostels for men and for women on the east side of the campus. Each resident is housed in the hostel set aside for that group.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_36",
+    "source_id": 36,
+    "category": "Hostel",
+    "question": "What furniture is provided in a hostel room?",
+    "answer": "Each hostel room at Greenfield Institute of Technology is shared by two students and includes a study table, a cupboard, and a ceiling fan. Those items are part of the room.",
+    "text": "Category: Hostel\nQuestion: What furniture is provided in a hostel room?\nAnswer: Each hostel room at Greenfield Institute of Technology is shared by two students and includes a study table, a cupboard, and a ceiling fan. Those items are part of the room.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_37",
+    "source_id": 37,
+    "category": "Hostel",
+    "question": "What time does the hostel gate close on weekdays?",
+    "answer": "The hostel gate at Greenfield Institute of Technology closes at 9:30 PM on weekdays. Residents are expected back before the gate closes.",
+    "text": "Category: Hostel\nQuestion: What time does the hostel gate close on weekdays?\nAnswer: The hostel gate at Greenfield Institute of Technology closes at 9:30 PM on weekdays. Residents are expected back before the gate closes.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_38",
+    "source_id": 38,
+    "category": "Hostel",
+    "question": "What are the dining hall timings?",
+    "answer": "The hostel dining hall at Greenfield Institute of Technology serves breakfast from 7:30 AM to 9:00 AM, lunch from 12:30 PM to 2:00 PM, and dinner from 7:30 PM to 9:00 PM. Meals are served in those three sittings.",
+    "text": "Category: Hostel\nQuestion: What are the dining hall timings?\nAnswer: The hostel dining hall at Greenfield Institute of Technology serves breakfast from 7:30 AM to 9:00 AM, lunch from 12:30 PM to 2:00 PM, and dinner from 7:30 PM to 9:00 PM. Meals are served in those three sittings.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_39",
+    "source_id": 39,
+    "category": "Hostel",
+    "question": "Can parents visit a hostel resident?",
+    "answer": "Visitors may meet hostel residents of Greenfield Institute of Technology in the common lounge between 4:00 PM and 6:00 PM. Visits take place in that lounge during those hours.",
+    "text": "Category: Hostel\nQuestion: Can parents visit a hostel resident?\nAnswer: Visitors may meet hostel residents of Greenfield Institute of Technology in the common lounge between 4:00 PM and 6:00 PM. Visits take place in that lounge during those hours.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_40",
+    "source_id": 40,
+    "category": "Hostel",
+    "question": "Is Wi-Fi available for hostel residents?",
+    "answer": "Hostel residents at Greenfield Institute of Technology can use Wi-Fi in the hostel common rooms. The connection is available in those shared rooms.",
+    "text": "Category: Hostel\nQuestion: Is Wi-Fi available for hostel residents?\nAnswer: Hostel residents at Greenfield Institute of Technology can use Wi-Fi in the hostel common rooms. The connection is available in those shared rooms.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_41",
+    "source_id": 41,
+    "category": "Library",
+    "question": "Where is the central library, and what are its hours?",
+    "answer": "The central library of Greenfield Institute of Technology is in Block A, and it stays open from 8:00 AM to 8:00 PM on weekdays and from 9:00 AM to 1:00 PM on Saturdays. Those hours apply to the Block A library.",
+    "text": "Category: Library\nQuestion: Where is the central library, and what are its hours?\nAnswer: The central library of Greenfield Institute of Technology is in Block A, and it stays open from 8:00 AM to 8:00 PM on weekdays and from 9:00 AM to 1:00 PM on Saturdays. Those hours apply to the Block A library.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_42",
+    "source_id": 42,
+    "category": "Library",
+    "question": "How many books can a student borrow, and for how long?",
+    "answer": "A student of Greenfield Institute of Technology may borrow up to four books from the central library for 14 days. Both the four-book limit and the 14-day loan period apply.",
+    "text": "Category: Library\nQuestion: How many books can a student borrow, and for how long?\nAnswer: A student of Greenfield Institute of Technology may borrow up to four books from the central library for 14 days. Both the four-book limit and the 14-day loan period apply.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_43",
+    "source_id": 43,
+    "category": "Library",
+    "question": "What is charged if a library book is returned late?",
+    "answer": "Greenfield Institute of Technology charges Rs. 5 for each day a library book is kept past its due date. The charge is counted for every overdue day.",
+    "text": "Category: Library\nQuestion: What is charged if a library book is returned late?\nAnswer: Greenfield Institute of Technology charges Rs. 5 for each day a library book is kept past its due date. The charge is counted for every overdue day.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_44",
+    "source_id": 44,
+    "category": "Library",
+    "question": "How large is the library collection?",
+    "answer": "The central library at Greenfield Institute of Technology holds about 45,000 books and also provides a digital reading room. Students can use the books and that reading room.",
+    "text": "Category: Library\nQuestion: How large is the library collection?\nAnswer: The central library at Greenfield Institute of Technology holds about 45,000 books and also provides a digital reading room. Students can use the books and that reading room.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_45",
+    "source_id": 45,
+    "category": "Library",
+    "question": "Where are the quiet seats and the group rooms?",
+    "answer": "Silent study areas in the Greenfield Institute of Technology library are on the second floor, and group discussion rooms must be booked at least one day in advance. Quiet work uses the second floor, while a group room needs that booking.",
+    "text": "Category: Library\nQuestion: Where are the quiet seats and the group rooms?\nAnswer: Silent study areas in the Greenfield Institute of Technology library are on the second floor, and group discussion rooms must be booked at least one day in advance. Quiet work uses the second floor, while a group room needs that booking.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_46",
+    "source_id": 46,
+    "category": "Transportation",
+    "question": "Which neighbourhoods do the college buses serve?",
+    "answer": "College buses of Greenfield Institute of Technology serve Riverview Colony, Lakeview Nagar, Old Market, and Hilltop Layout. These neighbourhoods are the areas on the bus routes.",
+    "text": "Category: Transportation\nQuestion: Which neighbourhoods do the college buses serve?\nAnswer: College buses of Greenfield Institute of Technology serve Riverview Colony, Lakeview Nagar, Old Market, and Hilltop Layout. These neighbourhoods are the areas on the bus routes.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_47",
+    "source_id": 47,
+    "category": "Transportation",
+    "question": "What time do weekday buses leave the campus?",
+    "answer": "Weekday college buses leave the Greenfield Institute of Technology campus at 5:00 PM. That is the evening departure time from campus.",
+    "text": "Category: Transportation\nQuestion: What time do weekday buses leave the campus?\nAnswer: Weekday college buses leave the Greenfield Institute of Technology campus at 5:00 PM. That is the evening departure time from campus.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_48",
+    "source_id": 48,
+    "category": "Transportation",
+    "question": "When do morning buses reach the main gate?",
+    "answer": "Morning buses arrive at the main gate of Greenfield Institute of Technology by 8:40 AM. Riders on the morning service reach campus by that time.",
+    "text": "Category: Transportation\nQuestion: When do morning buses reach the main gate?\nAnswer: Morning buses arrive at the main gate of Greenfield Institute of Technology by 8:40 AM. Riders on the morning service reach campus by that time.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_49",
+    "source_id": 49,
+    "category": "Transportation",
+    "question": "Where do I ask about a college bus route?",
+    "answer": "The bus coordinator of Greenfield Institute of Technology works in the office next to the security cabin at the main gate. Questions about a route can be taken to that office.",
+    "text": "Category: Transportation\nQuestion: Where do I ask about a college bus route?\nAnswer: The bus coordinator of Greenfield Institute of Technology works in the office next to the security cabin at the main gate. Questions about a route can be taken to that office.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_50",
+    "source_id": 50,
+    "category": "Transportation",
+    "question": "What should I show before getting on a college bus?",
+    "answer": "A student must show a Greenfield Institute of Technology identity card before boarding a college bus. The card is checked when the student boards.",
+    "text": "Category: Transportation\nQuestion: What should I show before getting on a college bus?\nAnswer: A student must show a Greenfield Institute of Technology identity card before boarding a college bus. The card is checked when the student boards.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_51",
+    "source_id": 51,
+    "category": "Laboratories",
+    "question": "How many computers are in the computing laboratory, and when is it open?",
+    "answer": "The computing laboratory in Block B at Greenfield Institute of Technology has 80 workstations and stays open from 9:00 AM to 6:00 PM. Students may use those machines during the open hours.",
+    "text": "Category: Laboratories\nQuestion: How many computers are in the computing laboratory, and when is it open?\nAnswer: The computing laboratory in Block B at Greenfield Institute of Technology has 80 workstations and stays open from 9:00 AM to 6:00 PM. Students may use those machines during the open hours.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_52",
+    "source_id": 52,
+    "category": "Laboratories",
+    "question": "What should I wear in the electronics laboratory?",
+    "answer": "Students entering the electronics laboratory at Greenfield Institute of Technology must wear a lab coat and closed shoes. Both are required inside that laboratory.",
+    "text": "Category: Laboratories\nQuestion: What should I wear in the electronics laboratory?\nAnswer: Students entering the electronics laboratory at Greenfield Institute of Technology must wear a lab coat and closed shoes. Both are required inside that laboratory.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_53",
+    "source_id": 53,
+    "category": "Laboratories",
+    "question": "When are first-year laboratory sessions held?",
+    "answer": "First-year laboratory sessions at Greenfield Institute of Technology are held on Tuesday and Thursday afternoons. First-year students attend their labs on those afternoons.",
+    "text": "Category: Laboratories\nQuestion: When are first-year laboratory sessions held?\nAnswer: First-year laboratory sessions at Greenfield Institute of Technology are held on Tuesday and Thursday afternoons. First-year students attend their labs on those afternoons.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_54",
+    "source_id": 54,
+    "category": "Laboratories",
+    "question": "Lab record deadline?",
+    "answer": "Students at Greenfield Institute of Technology must submit the laboratory record during the week after each experiment. The record for an experiment is due in the following week.",
+    "text": "Category: Laboratories\nQuestion: Lab record deadline?\nAnswer: Students at Greenfield Institute of Technology must submit the laboratory record during the week after each experiment. The record for an experiment is due in the following week.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_55",
+    "source_id": 55,
+    "category": "Laboratories",
+    "question": "Where is the mechanical workshop?",
+    "answer": "The mechanical workshop of Greenfield Institute of Technology is in the south annex, and a laboratory instructor supervises every session held there. Workshop sessions run with that instructor present.",
+    "text": "Category: Laboratories\nQuestion: Where is the mechanical workshop?\nAnswer: The mechanical workshop of Greenfield Institute of Technology is in the south annex, and a laboratory instructor supervises every session held there. Workshop sessions run with that instructor present.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_56",
+    "source_id": 56,
+    "category": "Campus",
+    "question": "What is the street address of the campus?",
+    "answer": "The campus of Greenfield Institute of Technology is located at 18 Cedar Avenue, Greenfield City. This street address is the location of the campus.",
+    "text": "Category: Campus\nQuestion: What is the street address of the campus?\nAnswer: The campus of Greenfield Institute of Technology is located at 18 Cedar Avenue, Greenfield City. This street address is the location of the campus.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_57",
+    "source_id": 57,
+    "category": "Campus",
+    "question": "Which kind of university is the institute affiliated with?",
+    "answer": "Greenfield Institute of Technology is affiliated with a state technological university. The institute states the affiliation in that form.",
+    "text": "Category: Campus\nQuestion: Which kind of university is the institute affiliated with?\nAnswer: Greenfield Institute of Technology is affiliated with a state technological university. The institute states the affiliation in that form.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_58",
+    "source_id": 58,
+    "category": "Campus",
+    "question": "What are the visitor hours at the main gate?",
+    "answer": "Visitors may enter through the main gate of Greenfield Institute of Technology on Cedar Avenue between 7:00 AM and 7:00 PM. Visitor entry is allowed during those hours.",
+    "text": "Category: Campus\nQuestion: What are the visitor hours at the main gate?\nAnswer: Visitors may enter through the main gate of Greenfield Institute of Technology on Cedar Avenue between 7:00 AM and 7:00 PM. Visitor entry is allowed during those hours.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_59",
+    "source_id": 59,
+    "category": "Campus",
+    "question": "Is there a cafeteria for snacks?",
+    "answer": "The cafeteria in Block D at Greenfield Institute of Technology serves snacks from 10:00 AM to 5:00 PM. Snacks are sold there between those times.",
+    "text": "Category: Campus\nQuestion: Is there a cafeteria for snacks?\nAnswer: The cafeteria in Block D at Greenfield Institute of Technology serves snacks from 10:00 AM to 5:00 PM. Snacks are sold there between those times.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_60",
+    "source_id": 60,
+    "category": "Campus",
+    "question": "What help is available if a student feels unwell on campus?",
+    "answer": "Greenfield Institute of Technology has a health room with a nurse on duty from 9:00 AM to 5:00 PM on working days. A student who feels unwell can visit that room while the nurse is on duty.",
+    "text": "Category: Campus\nQuestion: What help is available if a student feels unwell on campus?\nAnswer: Greenfield Institute of Technology has a health room with a nurse on duty from 9:00 AM to 5:00 PM on working days. A student who feels unwell can visit that room while the nurse is on duty.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_61",
+    "source_id": 61,
+    "category": "Campus",
+    "question": "Which sports facilities can students use?",
+    "answer": "Greenfield Institute of Technology has a football field, a basketball court, and an indoor badminton court. Students can use these sports areas on campus.",
+    "text": "Category: Campus\nQuestion: Which sports facilities can students use?\nAnswer: Greenfield Institute of Technology has a football field, a basketball court, and an indoor badminton court. Students can use these sports areas on campus.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_62",
+    "source_id": 62,
+    "category": "Academics",
+    "question": "How many teaching weeks are there in a semester?",
+    "answer": "Each semester at Greenfield Institute of Technology includes 16 weeks of teaching, followed by an end-of-semester assessment. The teaching portion of the semester is those 16 weeks.",
+    "text": "Category: Academics\nQuestion: How many teaching weeks are there in a semester?\nAnswer: Each semester at Greenfield Institute of Technology includes 16 weeks of teaching, followed by an end-of-semester assessment. The teaching portion of the semester is those 16 weeks.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_63",
+    "source_id": 63,
+    "category": "Academics",
+    "question": "How much attendance is needed for the end-of-semester assessment?",
+    "answer": "A student at Greenfield Institute of Technology needs at least 75 percent attendance to sit for the end-of-semester assessment. A lower attendance percentage keeps the student out of that assessment.",
+    "text": "Category: Academics\nQuestion: How much attendance is needed for the end-of-semester assessment?\nAnswer: A student at Greenfield Institute of Technology needs at least 75 percent attendance to sit for the end-of-semester assessment. A lower attendance percentage keeps the student out of that assessment.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_64",
+    "source_id": 64,
+    "category": "Academics",
+    "question": "Could you explain the letter grading scale used at the institute?",
+    "answer": "Greenfield Institute of Technology awards A for a score from 9.0 to 10, B for 8.0 to 8.9, C for 7.0 to 7.9, D for 6.0 to 6.9, and F for a score below 6.0. These letters make up the institute grading scale.",
+    "text": "Category: Academics\nQuestion: Could you explain the letter grading scale used at the institute?\nAnswer: Greenfield Institute of Technology awards A for a score from 9.0 to 10, B for 8.0 to 8.9, C for 7.0 to 7.9, D for 6.0 to 6.9, and F for a score below 6.0. These letters make up the institute grading scale.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_65",
+    "source_id": 65,
+    "category": "Academics",
+    "question": "What can a student do after failing a course?",
+    "answer": "A student who fails a course at Greenfield Institute of Technology may take the supplementary assessment held in July. That July sitting is the repeat chance for the failed course.",
+    "text": "Category: Academics\nQuestion: What can a student do after failing a course?\nAnswer: A student who fails a course at Greenfield Institute of Technology may take the supplementary assessment held in July. That July sitting is the repeat chance for the failed course.",
+    "chunk_index": 0
+  },
+  {
+    "doc_id": "doc_66",
+    "source_id": 66,
+    "category": "Academics",
+    "question": "Where are faculty office hours posted?",
+    "answer": "Faculty office hours at Greenfield Institute of Technology are posted on the department notice board every Monday. Students should check that notice board for the weekly hours.",
+    "text": "Category: Academics\nQuestion: Where are faculty office hours posted?\nAnswer: Faculty office hours at Greenfield Institute of Technology are posted on the department notice board every Monday. Students should check that notice board for the weekly hours.",
+    "chunk_index": 0
+  }
+]
