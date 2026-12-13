@@ -6,11 +6,11 @@ Settings: top-k = 3, similarity threshold = 0.3.
 
 | # | Type | Question | Expected | Actual Result | Top score (record id, category) | Records used | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | Factual | What courses are offered? | Courses | Greenfield Institute of Technology offers two‑year Master of Technology programs in Computer Science and in Embedded Systems, alongside its B.Tech undergradu... | 0.4258 (3, Courses) | 3, 6, 4 | PASS |
+| 1 | Factual | What courses are offered? | Courses | Greenfield Institute of Technology offers two‑year Master of Technology programs in Computer Science and in Embedded Systems, alongside its B.Tech program wh... | 0.4258 (3, Courses) | 3, 6, 4 | PASS |
 | 2 | Factual | What is the admission process? | Admissions | Applicants submit the Greenfield Institute of Technology admission form online through the institute’s admissions portal. | 0.5298 (8, Admissions) | 8, 32, 7 | PASS |
 | 3 | Factual | What is the eligibility for B.Tech? | Eligibility, Admissions, or Courses | To be eligible for B.Tech at Greenfield Institute of Technology, a candidate must:  - Be at least 17 years old on 1 July of the admission year, and   - Have ... | 0.6827 (15, Eligibility) | 15, 14, 13 | PASS |
 | 4 | Factual | Does the college provide hostel facilities? | Hostel | Yes, the college provides hostel facilities. | 0.5650 (39, Hostel) | 39, 40, 36 | PASS |
-| 5 | Factual | What is the placement support? | Placements | Placement support is the assistance provided by the placement cell, which is located on the first floor of Block C. Students go to that office for campus pla... | 0.5115 (24, Placements) | 24, 25 | PASS |
+| 5 | Factual | What is the placement support? | Placements | Placement support is the assistance provided by the placement cell, which is located on the first floor of Block C. | 0.5115 (24, Placements) | 24, 25 | PASS |
 | 6 | Factual | Is there a library on campus? | Library | Yes, the campus has a central library. | 0.4255 (44, Library) | 44, 41, 56 | PASS |
 | 7 | Factual | Does the college offer any scholarships? | Scholarships | Yes. Greenfield Institute of Technology offers scholarships, with applications open from July until 31 August, and also provides need‑based grants of up to R... | 0.4882 (32, Scholarships) | 32, 30, 31 | PASS |
 | 8 | Paraphrased | Which academic programs can students study? | Courses | I could not find this information in the provided dataset. | 0.3679 (6, Courses) | 6, 30, 61 | FAIL |
