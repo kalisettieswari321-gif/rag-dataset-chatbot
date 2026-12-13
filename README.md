@@ -120,3 +120,11 @@ These are outside the dataset and should return the fallback sentence:
 3. Records below the similarity threshold are ignored.
 4. If no record passes, the chatbot returns the fallback sentence and does not call Groq.
 5. If one or more records pass, Groq writes a short answer using only those records.
+
+## Known limitations
+
+The test question “Which academic programs can students study?” fails: its top three matches are source IDs 6, 30, and 61 (Courses, Scholarships, and Campus), scoring 0.3679, 0.3376, and 0.3198, and none contains the programs list; the chatbot safely returns the exact fallback instead of inventing an answer. The retriever also confirms that “What courses are offered?” matches source IDs 3, 6, and 4 (master’s programs, electives, and class times; scores 0.4258, 0.3939, and 0.3690) but not the undergraduate-branches records (source IDs 1 and 5), so its answer can be incomplete. This likely happens because dataset questions are specific and each document is embedded as category + question + answer, allowing short generic queries to match weakly. The threshold remains 0.30: missing-fact queries for hostel fee, examination fee, bus fee, and international-student admission retrieved related records scoring 0.4032, 0.4534, 0.3374, and 0.3402 respectively. The first two scores exceed the failing paraphrase’s top score; the latter two are comparable but lower. Lowering the threshold would not fix ranking and could weaken protection; the strict grounding prompt returns the exact fallback for these cases.
+
+- Embed question text only or use multi-vector retrieval.
+- Add query expansion.
+- Add more paraphrased questions to the dataset.
